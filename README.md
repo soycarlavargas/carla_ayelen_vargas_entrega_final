@@ -139,3 +139,6 @@ SELECT * FROM articulo;
 ```
 
 Después de crear, actualizar o eliminar artículos, ejecutá `SELECT * FROM articulo;` para comprobar los cambios. También se puede reiniciar la aplicación y consultar nuevamente para verificar la persistencia.
+
+## Demo
+[Ver demo en YouTube](https://www.youtube.com/watch?v=qTultkSQcfA)
